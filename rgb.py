@@ -1,7 +1,7 @@
 import cv2
 import matplotlib.pyplot as plt
 
-# --- Input gambar (ubah path sesuai file kamu) ---
+# --- Input gambar  ---
 img = cv2.imread(r"D:\pemrograman\py\pengolahan-citra\histogram\fitgirl-10px.png")
 
 # OpenCV default pakai format BGR, jadi ubah ke RGB biar lebih mudah dipahami
